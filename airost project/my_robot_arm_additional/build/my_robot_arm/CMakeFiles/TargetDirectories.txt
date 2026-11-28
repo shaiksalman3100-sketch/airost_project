@@ -1,0 +1,9 @@
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/uninstall.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/my_robot_arm_uninstall.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/test.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/edit_cache.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/rebuild_cache.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/list_install_components.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/install.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/install/local.dir
+/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm/CMakeFiles/install/strip.dir

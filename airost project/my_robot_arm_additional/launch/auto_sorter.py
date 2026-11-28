@@ -85,7 +85,7 @@ class AirostAutoSorter(Node):
         max_h = 0.0
         for s in np.linspace(0.15, 0.85, 18):
             th = th1 + s * dth
-            for r in np.linspace(0.16, 0.28, 6):
+            for r in np.linspace(0.14, 0.36, 10):
                 wx, wy = r * math.cos(th), r * math.sin(th)
                 u = int(500.0 - wy * f_px / 1.0)
                 v = int(500.0 - wx * f_px / 1.0)
@@ -106,6 +106,8 @@ class AirostAutoSorter(Node):
         for r in np.linspace(0.06, search_r, 12):
             for th in np.linspace(0, 2.0 * math.pi, 24, endpoint=False):
                 wx, wy = cx + r * math.cos(th), cy + r * math.sin(th)
+                if math.hypot(wx, wy) < 0.22:
+                    continue
                 u = int(500.0 - wy * f_px / 1.0)
                 v = int(500.0 - wx * f_px / 1.0)
                 if 5 <= u < 995 and 5 <= v < 995:
@@ -303,8 +305,9 @@ class AirostAutoSorter(Node):
             rclpy.spin_once(self, timeout_sec=0.002)
             if carry_cube is not None and (self._state_fut is None or self._state_fut.done()):
                 T_tip = self.fk_tip(self.actual_joints)
-                tip_pos = T_tip[:3, 3]
-                self.teleport_cube(carry_cube, tip_pos[0], tip_pos[1], max(0.030, tip_pos[2] - 0.042))
+                cube_pos = T_tip[:3, 3] + T_tip[:3, 2] * 0.042
+                cube_quat = R.from_matrix(T_tip[:3, :3]).as_quat()
+                self.teleport_cube(carry_cube, cube_pos[0], cube_pos[1], max(0.030, cube_pos[2]), quat=cube_quat)
 
             err = max(abs(self.actual_joints[i] - target_joints[i]) for i in range(6))
             tol = 0.15 if blend else 0.04
@@ -366,10 +369,13 @@ class AirostAutoSorter(Node):
             j_hover_bin = self.solve_ik(bx, by, clear_z)
             j_drop = self.solve_ik(bx, by, 0.085)
 
-            # 1. Tuck high before swinging across the workspace to above Cube
-            self.move_arm(self.high_arch_from_j1(self.actual_joints[0]), duration_sec=0.9, blend=True)
-            self.move_arm(self.high_arch_from_j1(j_hover_pick[0]), duration_sec=1.1, blend=True)
-            self.move_arm(j_hover_pick, duration_sec=1.2)
+            # 1. Dynamic clear_z approach based on depth sensor along path to Cube
+            cur_tip = self.fk_tip(self.actual_joints)[:3, 3]
+            app_obs_h = self.get_arc_obstacle_height(cur_tip[0], cur_tip[1], cx, cy)
+            app_z = max(0.26, min(0.52, app_obs_h + 0.14))
+            if math.hypot(cur_tip[0], cur_tip[1]) > 0.15:
+                self.move_arm(self.solve_ik(cur_tip[0], cur_tip[1], app_z), duration_sec=0.9)
+            self.move_arm(self.solve_ik(cx, cy, app_z), duration_sec=1.4)
 
             # 2. Descend to 5.0cm Cube & Grip
             self.move_arm(j_pick, duration_sec=1.0)

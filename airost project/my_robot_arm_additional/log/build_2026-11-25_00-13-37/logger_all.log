@@ -1,0 +1,105 @@
+[0.170s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.170s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7e439929f670>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e439945cd90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e439945cd90>>)
+[0.311s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.312s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.313s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.313s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.314s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.314s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.314s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional'
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.316s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.317s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.318s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.319s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.320s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.321s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.340s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'my_robot_arm'
+[0.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.341s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.367s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 325 installed packages in /opt/ros/humble
+[0.380s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.461s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_args' from command line to 'None'
+[0.468s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_target' from command line to 'None'
+[0.468s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_clean_cache' from command line to 'False'
+[0.469s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_clean_first' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'cmake_force_configure' from command line to 'False'
+[0.470s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'ament_cmake_args' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'catkin_cmake_args' from command line to 'None'
+[0.471s] Level 5:colcon.colcon_core.verb:set package 'my_robot_arm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.472s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_arm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm', 'merge_install': False, 'path': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional', 'symlink_install': False, 'test_result_base': None}
+[0.473s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.474s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.475s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional' with build type 'ament_cmake'
+[0.476s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional'
+[0.480s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.481s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.481s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/d/study/presentaion/airost project/my_robot_arm_additional -DCMAKE_INSTALL_PREFIX=/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm
+[4.386s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /mnt/d/study/presentaion/airost project/my_robot_arm_additional -DCMAKE_INSTALL_PREFIX=/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm
+[4.403s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm -- -j8 -l8
+[4.636s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm -- -j8 -l8
+[4.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm
+[7.761s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_arm)
+[7.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm
+[7.766s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm' for CMake module files
+[7.826s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm' for CMake config files
+[7.864s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_arm', 'cmake_prefix_path')
+[7.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.ps1'
+[7.876s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.dsv'
+[7.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.sh'
+[7.905s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/bin'
+[7.906s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/lib/pkgconfig/my_robot_arm.pc'
+[7.907s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/lib/python3.10/site-packages'
+[7.909s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/bin'
+[7.910s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.ps1'
+[7.920s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.dsv'
+[7.930s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.sh'
+[7.939s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.bash'
+[7.951s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.zsh'
+[7.964s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/colcon-core/packages/my_robot_arm)
+[7.985s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_arm)
+[7.986s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm' for CMake module files
+[8.052s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm' for CMake config files
+[8.097s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_arm', 'cmake_prefix_path')
+[8.098s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.ps1'
+[8.110s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.dsv'
+[8.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/hook/cmake_prefix_path.sh'
+[8.136s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/bin'
+[8.137s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/lib/pkgconfig/my_robot_arm.pc'
+[8.139s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/lib/python3.10/site-packages'
+[8.140s] Level 1:colcon.colcon_core.environment:checking '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/bin'
+[8.142s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.ps1'
+[8.154s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.dsv'
+[8.163s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.sh'
+[8.173s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.bash'
+[8.184s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.zsh'
+[8.194s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/colcon-core/packages/my_robot_arm)
+[8.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[8.202s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[8.203s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[8.204s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[8.252s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[8.253s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[8.253s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[8.254s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[8.254s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[8.255s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[8.255s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/local_setup.ps1'
+[8.260s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/_local_setup_util_ps1.py'
+[8.267s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/setup.ps1'
+[8.276s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/local_setup.sh'
+[8.282s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/_local_setup_util_sh.py'
+[8.288s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/setup.sh'
+[8.294s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/local_setup.bash'
+[8.302s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/setup.bash'
+[8.309s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/local_setup.zsh'
+[8.316s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/setup.zsh'

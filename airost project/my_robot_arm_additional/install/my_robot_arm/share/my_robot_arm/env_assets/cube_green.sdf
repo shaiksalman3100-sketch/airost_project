@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="cube_green">
+    <link name="link">
+      <inertial>
+        <mass>0.05</mass>
+        <inertia>
+          <ixx>0.00002</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>0.00002</iyy><iyz>0</iyz><izz>0.00002</izz>
+        </inertia>
+      </inertial>
+      <collision name="collision">
+        <geometry><box><size>0.05 0.05 0.05</size></box></geometry>
+        <surface><friction><ode><mu>10.0</mu><mu2>10.0</mu2></ode></friction></surface>
+      </collision>
+      <visual name="visual">
+        <pose>-0.025 -0.025 -0.025 0 0 0</pose>
+        <geometry><mesh><uri>file:///mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/cube.STL</uri></mesh></geometry>
+        <material><script><name>Gazebo/Green</name></script></material>
+      </visual>
+    </link>
+  </model>
+</sdf>

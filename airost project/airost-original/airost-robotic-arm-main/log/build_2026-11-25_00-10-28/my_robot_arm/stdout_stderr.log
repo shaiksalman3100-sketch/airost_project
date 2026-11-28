@@ -1,0 +1,62 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/build/my_robot_arm
+-- Install configuration: ""
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/config
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/config/controllers.yaml
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/config/joint_names_my_robot_arm.yaml
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/auto_sorter_original.py
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/display.launch
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/gazebo.launch
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/gazebo_arena.launch_original.py
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/view_arm.launch.py
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/__pycache__
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/launch/__pycache__/gazebo_arena.launch_original.cpython-310.pyc
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/base_link.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_1.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_2.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_3.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_4.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_5.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/meshes/link_6.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/urdf
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.csv
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.urdf
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/bin.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/cube.STL
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/qr_blue.png
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/qr_green.png
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/qr_red.png
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/sorting_world.world
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/ament_index/resource_index/package_run_dependencies/my_robot_arm
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/ament_index/resource_index/parent_prefix_path/my_robot_arm
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.sh
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.dsv
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/environment/path.sh
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/environment/path.dsv
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/local_setup.bash
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/local_setup.sh
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/local_setup.zsh
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/local_setup.dsv
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/package.dsv
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/ament_index/resource_index/packages/my_robot_arm
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig.cmake
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig-version.cmake
+-- Installing: /mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/package.xml

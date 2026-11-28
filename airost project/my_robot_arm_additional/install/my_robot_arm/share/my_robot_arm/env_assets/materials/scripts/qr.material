@@ -1,0 +1,43 @@
+
+material QR/Red
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture qr_red.png
+        filtering none none none
+      }
+    }
+  }
+}
+material QR/Green
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture qr_green.png
+        filtering none none none
+      }
+    }
+  }
+}
+material QR/Blue
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture qr_blue.png
+        filtering none none none
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="overhead_camera">
+    <static>true</static>
+    <pose>0.0 0.0 1.25 0 1.570796 0</pose>
+    <link name="camera_link">
+      <sensor type="depth" name="overhead_cam">
+        <update_rate>5.0</update_rate>
+        <camera name="head">
+          <horizontal_fov>1.05</horizontal_fov>
+          <image><width>1000</width><height>1000</height><format>R8G8B8</format></image>
+          <clip><near>0.05</near><far>5.0</far></clip>
+        </camera>
+        <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+          <ros><namespace>/vision</namespace></ros>
+          <camera_name>overhead_camera</camera_name>
+          <frame_name>camera_link</frame_name>
+        </plugin>
+      </sensor>
+    </link>
+  </model>
+</sdf>

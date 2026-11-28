@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="bin_red">
+    <static>true</static>
+    <link name="link">
+      <collision name="floor_col">
+        <pose>0 0 0.0025 0 0 0</pose>
+        <geometry><box><size>0.16 0.16 0.005</size></box></geometry>
+      </collision>
+      <!-- Genuine SolidWorks bin.STL mesh rotated from Y-up to Z-up -->
+      <visual name="solidworks_bin_visual">
+        <pose>-0.08 0.08 0 1.570796 0 0</pose>
+        <geometry><mesh><uri>file:///mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/bin.STL</uri></mesh></geometry>
+        <material><script><name>Gazebo/White</name></script></material>
+      </visual>
+      <visual name="qr_visual">
+        <pose>0 0 0.012 0 0 0</pose>
+        <geometry><box><size>0.11 0.11 0.001</size></box></geometry>
+        <material>
+          <script>
+            <uri>file:///mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/materials/scripts</uri>
+            <uri>file:///mnt/d/study/presentaion/airost project/airost-original/airost-robotic-arm-main/install/my_robot_arm/share/my_robot_arm/env_assets/materials/textures</uri>
+            <name>QR/Red</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

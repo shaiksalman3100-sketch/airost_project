@@ -1,0 +1,150 @@
+[0.000000] (-) TimerEvent: {}
+[0.000819] (my_robot_arm) JobQueued: {'identifier': 'my_robot_arm', 'dependencies': OrderedDict()}
+[0.001460] (my_robot_arm) JobStarted: {'identifier': 'my_robot_arm'}
+[0.029066] (my_robot_arm) JobProgress: {'identifier': 'my_robot_arm', 'progress': 'cmake'}
+[0.057835] (my_robot_arm) Command: {'cmd': ['/usr/bin/cmake', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional', '-DCMAKE_INSTALL_PREFIX=/mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm'], 'cwd': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'salman'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/salman'), ('OLDPWD', '/home/salman'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'salman'), ('NAME', 'Salman'), ('WSL_INTEROP', '/run/WSL/1051_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/sayee/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/sayee/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/sayee/AppData/Local/GitHubDesktop/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.098180] (-) TimerEvent: {}
+[0.198866] (-) TimerEvent: {}
+[0.299674] (-) TimerEvent: {}
+[0.321510] (my_robot_arm) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.399843] (-) TimerEvent: {}
+[0.500893] (-) TimerEvent: {}
+[0.601881] (-) TimerEvent: {}
+[0.702706] (-) TimerEvent: {}
+[0.803588] (-) TimerEvent: {}
+[0.833242] (my_robot_arm) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.903701] (-) TimerEvent: {}
+[1.004630] (-) TimerEvent: {}
+[1.105874] (-) TimerEvent: {}
+[1.190148] (my_robot_arm) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.205991] (-) TimerEvent: {}
+[1.306882] (-) TimerEvent: {}
+[1.408139] (-) TimerEvent: {}
+[1.509056] (-) TimerEvent: {}
+[1.610362] (-) TimerEvent: {}
+[1.711250] (-) TimerEvent: {}
+[1.764980] (my_robot_arm) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.787690] (my_robot_arm) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.789924] (my_robot_arm) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.791414] (my_robot_arm) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.811337] (-) TimerEvent: {}
+[1.833232] (my_robot_arm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.911472] (-) TimerEvent: {}
+[2.012868] (-) TimerEvent: {}
+[2.114134] (-) TimerEvent: {}
+[2.215405] (-) TimerEvent: {}
+[2.316428] (-) TimerEvent: {}
+[2.417260] (-) TimerEvent: {}
+[2.454291] (my_robot_arm) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.475622] (my_robot_arm) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.477440] (my_robot_arm) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.479013] (my_robot_arm) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.517368] (-) TimerEvent: {}
+[2.518968] (my_robot_arm) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.617614] (-) TimerEvent: {}
+[2.663219] (my_robot_arm) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.717718] (-) TimerEvent: {}
+[2.819654] (-) TimerEvent: {}
+[2.920928] (-) TimerEvent: {}
+[3.022062] (-) TimerEvent: {}
+[3.123133] (-) TimerEvent: {}
+[3.224389] (-) TimerEvent: {}
+[3.312546] (my_robot_arm) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.324555] (-) TimerEvent: {}
+[3.425428] (-) TimerEvent: {}
+[3.526711] (-) TimerEvent: {}
+[3.626183] (my_robot_arm) StdoutLine: {'line': b'-- Generating done\n'}
+[3.629082] (-) TimerEvent: {}
+[3.730163] (-) TimerEvent: {}
+[3.832164] (-) TimerEvent: {}
+[3.900577] (my_robot_arm) StdoutLine: {'line': b'-- Build files have been written to: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm\n'}
+[3.906937] (my_robot_arm) CommandEnded: {'returncode': 0}
+[3.914676] (my_robot_arm) JobProgress: {'identifier': 'my_robot_arm', 'progress': 'build'}
+[3.923886] (my_robot_arm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm', '--', '-j8', '-l8'], 'cwd': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'salman'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/salman'), ('OLDPWD', '/home/salman'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'salman'), ('NAME', 'Salman'), ('WSL_INTEROP', '/run/WSL/1051_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/sayee/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/sayee/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/sayee/AppData/Local/GitHubDesktop/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[3.932311] (-) TimerEvent: {}
+[4.033367] (-) TimerEvent: {}
+[4.158193] (my_robot_arm) CommandEnded: {'returncode': 0}
+[4.161080] (-) TimerEvent: {}
+[4.183077] (my_robot_arm) JobProgress: {'identifier': 'my_robot_arm', 'progress': 'install'}
+[4.196847] (my_robot_arm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm'], 'cwd': '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'salman'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/salman'), ('OLDPWD', '/home/salman'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'salman'), ('NAME', 'Salman'), ('WSL_INTEROP', '/run/WSL/1051_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/WSL/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/sayee/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/sayee/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/sayee/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/sayee/AppData/Local/GitHubDesktop/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.214139] (my_robot_arm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.218687] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config\n'}
+[4.254419] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config/controllers.yaml\n'}
+[4.261220] (-) TimerEvent: {}
+[4.336830] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config/joint_names_my_robot_arm.yaml\n'}
+[4.361369] (-) TimerEvent: {}
+[4.408005] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch\n'}
+[4.439075] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/auto_sorter.py\n'}
+[4.461543] (-) TimerEvent: {}
+[4.545242] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/display.launch\n'}
+[4.561689] (-) TimerEvent: {}
+[4.631837] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/gazebo.launch\n'}
+[4.661858] (-) TimerEvent: {}
+[4.743833] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/gazebo_arena.launch.py\n'}
+[4.762058] (-) TimerEvent: {}
+[4.855288] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/view_arm.launch.py\n'}
+[4.862165] (-) TimerEvent: {}
+[4.937698] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes\n'}
+[4.962349] (-) TimerEvent: {}
+[4.972184] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/base_link.STL\n'}
+[5.062494] (-) TimerEvent: {}
+[5.070553] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_1.STL\n'}
+[5.162694] (-) TimerEvent: {}
+[5.226884] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_2.STL\n'}
+[5.262856] (-) TimerEvent: {}
+[5.327982] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_3.STL\n'}
+[5.362990] (-) TimerEvent: {}
+[5.438558] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_4.STL\n'}
+[5.463092] (-) TimerEvent: {}
+[5.514121] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_5.STL\n'}
+[5.563237] (-) TimerEvent: {}
+[5.582411] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_6.STL\n'}
+[5.650530] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf\n'}
+[5.663335] (-) TimerEvent: {}
+[5.675740] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.csv\n'}
+[5.737542] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.urdf\n'}
+[5.763510] (-) TimerEvent: {}
+[5.809876] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets\n'}
+[5.833403] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/bin.STL\n'}
+[5.863670] (-) TimerEvent: {}
+[5.898159] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/cube.STL\n'}
+[5.963867] (-) TimerEvent: {}
+[5.980356] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_blue.png\n'}
+[6.064033] (-) TimerEvent: {}
+[6.083514] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_green.png\n'}
+[6.156368] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_red.png\n'}
+[6.164178] (-) TimerEvent: {}
+[6.236597] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/sorting_world.world\n'}
+[6.264323] (-) TimerEvent: {}
+[6.365350] (-) TimerEvent: {}
+[6.382774] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/package_run_dependencies/my_robot_arm\n'}
+[6.465485] (-) TimerEvent: {}
+[6.495033] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/parent_prefix_path/my_robot_arm\n'}
+[6.565602] (-) TimerEvent: {}
+[6.581610] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.sh\n'}
+[6.634339] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.dsv\n'}
+[6.665709] (-) TimerEvent: {}
+[6.690026] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/path.sh\n'}
+[6.745674] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/path.dsv\n'}
+[6.765811] (-) TimerEvent: {}
+[6.799623] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.bash\n'}
+[6.846013] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.sh\n'}
+[6.865918] (-) TimerEvent: {}
+[6.890531] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.zsh\n'}
+[6.935485] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.dsv\n'}
+[6.966020] (-) TimerEvent: {}
+[6.987975] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.dsv\n'}
+[7.058043] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/packages/my_robot_arm\n'}
+[7.066093] (-) TimerEvent: {}
+[7.135044] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig.cmake\n'}
+[7.166224] (-) TimerEvent: {}
+[7.188309] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig-version.cmake\n'}
+[7.248697] (my_robot_arm) StdoutLine: {'line': b'-- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.xml\n'}
+[7.266318] (-) TimerEvent: {}
+[7.285616] (my_robot_arm) CommandEnded: {'returncode': 0}
+[7.366430] (-) TimerEvent: {}
+[7.467175] (-) TimerEvent: {}
+[7.568515] (-) TimerEvent: {}
+[7.669284] (-) TimerEvent: {}
+[7.726067] (my_robot_arm) JobEnded: {'identifier': 'my_robot_arm', 'rc': 0}
+[7.735072] (-) EventReactorShutdown: {}

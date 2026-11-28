@@ -1,0 +1,47 @@
+[0.110s] Invoking command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm -- -j8 -l8
+[0.314s] Invoked command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm -- -j8 -l8
+[0.357s] Invoking command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm
+[0.373s] -- Install configuration: ""
+[0.385s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config
+[0.419s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config/controllers.yaml
+[0.447s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/config/joint_names_my_robot_arm.yaml
+[0.466s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch
+[0.502s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/auto_sorter.py
+[0.528s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/display.launch
+[0.553s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/gazebo.launch
+[0.576s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/gazebo_arena.launch.py
+[0.603s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/launch/view_arm.launch.py
+[0.622s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes
+[0.657s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/base_link.STL
+[0.684s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_1.STL
+[0.704s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_2.STL
+[0.725s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_3.STL
+[0.749s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_4.STL
+[0.768s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_5.STL
+[0.787s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/meshes/link_6.STL
+[0.802s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf
+[0.831s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.csv
+[0.849s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/urdf/my_robot_arm.urdf
+[0.865s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets
+[0.892s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/bin.STL
+[0.913s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/cube.STL
+[0.939s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_blue.png
+[0.960s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_green.png
+[0.984s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/qr_red.png
+[1.005s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/env_assets/sorting_world.world
+[1.051s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/package_run_dependencies/my_robot_arm
+[1.090s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/parent_prefix_path/my_robot_arm
+[1.113s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.sh
+[1.149s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/ament_prefix_path.dsv
+[1.171s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/path.sh
+[1.203s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/environment/path.dsv
+[1.230s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.bash
+[1.256s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.sh
+[1.280s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.zsh
+[1.302s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/local_setup.dsv
+[1.325s] -- Installing: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.dsv
+[1.423s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/ament_index/resource_index/packages/my_robot_arm
+[1.454s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig.cmake
+[1.476s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/cmake/my_robot_armConfig-version.cmake
+[1.501s] -- Up-to-date: /mnt/d/study/presentaion/airost project/my_robot_arm_additional/install/my_robot_arm/share/my_robot_arm/package.xml
+[1.514s] Invoked command in '/mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /mnt/d/study/presentaion/airost project/my_robot_arm_additional/build/my_robot_arm
