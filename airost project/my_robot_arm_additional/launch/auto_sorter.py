@@ -379,7 +379,7 @@ class AirostAutoSorter(Node):
                 grabbed_cube = f'cube_{color.lower()}'
             self.get_logger().info(f'Picked up {grabbed_cube}.')
 
-            # 3. Lift to adaptive clearance height & swing smoothly over the cylinder to above Bin
+            # 3. Lift to adaptive clearance height & swing smoothly over the cyl
             self.move_arm(j_hover_pick, duration_sec=1.1, carry_cube=grabbed_cube)
             self.move_arm(j_hover_bin, duration_sec=1.8, carry_cube=grabbed_cube)
 
